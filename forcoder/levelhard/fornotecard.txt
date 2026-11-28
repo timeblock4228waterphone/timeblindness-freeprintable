@@ -1,14 +1,3 @@
-4. **ARROW GRID (`B` -> `A[B]`, `C|D` -> `MinArrow`, 2×3):**
-   - **Rule:** Place **ONLY** `MinArrow` inside Box `A[B]`. **NEVER** place the `HourArrow` (`B`) in this grid (a single timestamp puts **1 arrow** in `A[B]`).
-   - **Box (`B`):** `1`=`A1` (`R1C1`), `2`=`A2` (`R1C2`), `3`=`A3` (`R1C3`), `4`=`A4` (`R2C1`), `5`=`A5` (`R2C2`), `6`=`A6` (`R2C3`) | `_`=blank
-   - **MinArrow (`M5` / `C|D`):**
-     - `00–10` (`2|6`, `1|1`, `1|2`) = **`↑`**
-     - `15–25` (`1|3`, `1|4`, `1|5`) = **`→`**
-     - `30–40` (`1|6`, `2|1`, `2|2`) = **`↓`**
-     - `45–55` (`2|3`, `2|4`, `2|5`) = **`←`**
-     - `_` = blank
-
-
 
 
 ## SYSTEM OVERVIEW
