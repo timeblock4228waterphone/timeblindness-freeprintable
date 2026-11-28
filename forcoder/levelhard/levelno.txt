@@ -1,3 +1,50 @@
+# 2×4 Time-Grid System
+
+## 1. Active Grid (Code Block Keeps Spacing Locked)
+
+```text
+╔════════════╦════════════╦════════════╦════════════╗
+║ [   ][   ] ║ [   ][   ] ║ [   ][   ] ║ [   ][   ] ║
+║ [   ][   ] ║ [   ][   ] ║ [   ][   ] ║ [   ][   ] ║
+╠════════════╬════════════╬════════════╬════════════╣
+║ [   ][   ] ║ [   ][   ] ║ [   ][   ] ║ [   ][   ] ║
+║ [   ][   ] ║ [   ][   ] ║ [   ][   ] ║ [   ][   ] ║
+╚════════════╩════════════╩════════════╩════════════╝
+```
+
+---
+
+## 2. Quadrant Rules (`a`)
+
+| Corner | Arrow | `a` Value | 6-Hour Window |
+| :--- | :---: | :---: | :--- |
+| Top-Left | `↖` | `1` | `01:30–07:29` |
+| Bottom-Left | `↙` | `2` | `07:30–13:29` |
+| Top-Right | `↗` | `3` | `13:30–19:29` |
+| Bottom-Right | `↘` | `4` | `19:30–01:29` |
+
+---
+
+## 3. Master Time Map (`b = 1 to 8`)
+
+| Row | Box 1 | Box 2 | Box 3 | Box 4 |
+| :--- | :---: | :---: | :---: | :---: |
+| **TOP (`b=1..4`)** | `[↖ 01:30][↗ 13:30]`<br>`[↙ 07:30][↘ 19:30]` | `[↖ 02:15][↗ 14:15]`<br>`[↙ 08:15][↘ 20:15]` | `[↖ 03:00][↗ 15:00]`<br>`[↙ 09:00][↘ 21:00]` | `[↖ 03:45][↗ 15:45]`<br>`[↙ 09:45][↘ 21:45]` |
+| **BOTTOM (`b=5..8`)** | `[↖ 04:30][↗ 16:30]`<br>`[↙ 10:30][↘ 22:30]` | `[↖ 05:15][↗ 17:15]`<br>`[↙ 11:15][↘ 23:15]` | `[↖ 06:00][↗ 18:00]`<br>`[↙ 12:00][↘ 00:00]` | `[↖ 06:45][↗ 18:45]`<br>`[↙ 12:45][↘ 00:45]` |
+
+---
+
+## 4. Seed & Formula Rules
+
+* **Seed (`A|B|C|D`):** `A` (`1–4`, 6-hr quadrant), `B` (`1–6`, hour slot), `C` (`1–2`, half-hour), `D` (`1–6`, 5-min step).
+* **Stop Rule:** If `B`, `C`, or `D` is `_` or missing, stop immediately and leave the grid blank.
+* **Total Minutes (`t`):** `t = 60[6(A - 1) + B] + [30(C - 1) + 5D]` *(if first bracket = `24` -> `00`; if second bracket = `60` -> `00`)*.
+* **6-Hour Offset (`t_cod`):** `M = 30(C - 1) + 5D` *(if `60` -> `0`)*; `t_cod = 60B + M` *(if `< 90`, add `1440`)*.
+* **Slot Formula (`T`):** `T = 360(a - 1) + 45(b - 1) + 90 + c` where `a=1–4`, `b=1–8`, `c=0–44`, and `Active Slot = b`.
+
+
+
+
 
 - **Seed (`A|B|C|D`):** `A` (1–4, 6-hr quadrant), `B` (1–6, hour slot), `C` (1–2, half-hour), `D` (1–6, 5-min step). Use `_` for intentionally missing parts.
 - **Total Minutes (`t`):** `t = 60[6(A - 1) + B] + [30(C - 1) + 5D]` (if first bracket = `24` -> `00`; if second bracket = `60` -> `00`).
