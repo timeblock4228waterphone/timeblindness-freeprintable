@@ -1,1 +1,117 @@
-hi
+below is the what you put into excel sheet
+
+for example
+
+in 
+
+b2
+you put the words
+You are here and that enough
+
+so it goes (letter number)= what you put in there
+
+
+this you put as the words
+
+
+the explaiton
+
+
+b4= INPUT TIME
+c4 =A (1-4)
+D4=	B (1-6)	Block Hour (1–6)
+E4=	C (1-2)	Half-Hour (1–2)
+F4	=D (1-6)	5-Min Step (1–6)
+G4=	SEED (A|B|C|D)	Combined A|B|C|D code
+H4	=Hour Arrow	Hour direction (↖ ↑ ↗ ↙ ↓ ↘)
+I4=	Min Arrow	Clock-face minute arrow (↑ → ↓ ←)
+J4=	Block Value (or Min Arrow)	Continuous 6-hour offset (90–445)
+
+what you put underneath
+
+b4= INPUT TIME
+c4 =A (1-4)
+D4=	B (1-6)
+E4=	C (1-2)	
+F4	=D (1-6)	
+G4=	SEED (A|B|C|D)	
+H4	=Hour Arrow	Hour direction 
+I4=	Min Arrow	Clock-face minute arrow 
+J4=	Block Value (or Min Arrow)	
+
+
+c8=00
+
+d9=15
+
+c10=30
+
+b9=45
+
+
+
+
+this you put the 
+= and then add under what ever collum it is
+(b5-j5)
+
+b5 =NOW()
+
+**C5** | Quarter (`a`: 1–4) | =INT((IF(HOUR(B5)=0,24,HOUR(B5))-1)/6)+1 |
+| **D5** | Block Hour (`b`: 1–6) | `=MOD(IF(HOUR(B5)=0,24,HOUR(B5))-1,6)+1 |
+| **E5** | Half-Hour (`c`: 1–2) | `=INT((IF(FLOOR(MINUTE(B5),5)=0,60,FLOOR(MINUTE(B5),5))-1)/30)+1` |
+| **F5** | 5-Min Step (`d`: 1–6) | `=INT(MOD(IF(FLOOR(MINUTE(B5),5)=0,60,FLOOR(MINUTE(B5),5))-1,30)/5)+1` |
+| **G5** | Combined Code (`a\|b\|c\|d`) | `=C5&"\|"&D5&"\|"&E5&"\|"&F5` |
+| **H5** | Hour Arrow (`b`) | `=CHOOSE(D5,"↖","↑","↗","↙","↓","↘")` |
+| **I5** | Minute Clock Arrow (`c,d`) | `=CHOOSE(E5*6+F5-6,"↑","↑","→","→","→","↓","↓","↓","←","←","←","↑")` |
+| **J5** | Continuous Block Value | `=60*D5+MOD(30*(E5-1)+5*F5,60)+IF(60*D5+MOD(30*(E5-1)+5*F5,60)<90,360,0)` |
+
+
+
+
+b14-d17
+
+
+
+• B14: =IF(AND($E$5=1,$F$5=1),$H$5,"")
+• C14: =IF(AND($E$5=1,$F$5=2),$H$5,"")
+• D14: =IF(AND($E$5=1,$F$5=3),$H$5,"")
+• B15: =IF(AND($E$5=1,$F$5=4),$H$5,"")
+• C15: =IF(AND($E$5=1,$F$5=5),$H$5,"")
+• D15: =IF(AND($E$5=1,$F$5=6),$H$5,"")
+• B16: =IF(AND($E$5=2,$F$5=1),$H$5,"")
+• C16: =IF(AND($E$5=2,$F$5=2),$H$5,"")
+• D16: =IF(AND($E$5=2,$F$5=3),$H$5,"")
+• B17: =IF(AND($E$5=2,$F$5=4),$H$5,"")
+• C17: =IF(AND($E$5=2,$F$5=5),$H$5,"")
+• D17: =IF(AND($E$5=2,$F$5=6),$H$5,"")
+
+e10-h11
+
+E10	=IF(AND($J$5>=90,$J$5<=134),"X","")
+F10	=IF(AND($J$5>=135,$J$5<=179),"X","")
+G10	=IF(AND($J$5>=180,$J$5<=224),"X","")
+H10	=IF(AND($J$5>=225,$J$5<=269),"X","")
+E11	=IF(AND($J$5>=270,$J$5<=314),"X","")
+F11	=IF(AND($J$5>=315,$J$5<=359),"X","")
+G11	=IF(AND($J$5>=360,$J$5<=404),"X","")
+H11	=IF(AND($J$5>=405,$J$5<=449),"X","")
+
+
+**F14** | `=IF($C$5=1,$H$5,"")` |
+| **G14** | `=IF($C$5=3,$H$5,"")` |
+| **F15** | `=IF($C$5=2,$H$5,"")` |
+| **G15** | `=IF($C$5=4,$H$5,"")` |
+
+
+f18-h19
+
+ **F18** | `=IF($D$5=1,$I$5,"")` |
+| **G18** | `=IF($D$5=2,$I$5,"")` |
+| **H18** | `=IF($D$5=3,$I$5,"")` |
+| **F19** | `=IF($D$5=4,$I$5,"")` |
+| **G19** | `=IF($D$5=5,$I$5,"")` |
+| **H19** | `=IF($D$5=6,$I$5,"")` |
+
+
+time now
