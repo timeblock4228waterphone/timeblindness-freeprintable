@@ -19,9 +19,34 @@ what time is it . it is time to breath . your worth is not tied to producitvity.
 thank you for staying.
 
 
-okay now that you read this the meeat is part 1 -6
+-------------------------
 
-t=35-(a-1)+45(b-1)+90+10c+d
+this is waht the seed math is if you wondering this is importatnt to have so the next part is easier
+
+
+Use 24-hour H (00–23). If H = 00, treat as 24.
+Solve H = 6(a - 1) + b (a = 1–4, b = 1–6).
+
+Compute M5 = M - (M mod 5). If M5 = 00, treat as 60.
+Solve M5 = 30(c - 1) + 5d (c = 1–2, d = 1–6).
+
+Replace the 4 active slot IDs (one in [a], one in [b], one in [c], and one in [d]—strictly 4 [X] markers total) with [X]. For all other slots, remove ONLY the letter (a, b, c, or d) and keep the square brackets around the number (e.g., [a1] becomes [1]). Keep the exact 1–8 line-number ruler on the left. Output ONLY in this exact format:
+
+```text
+1 | a|b|c|d
+2 |
+3 |   [a1]|[a3]   [b1]|[b2]|[b3]
+4 |   [a2]|[a4]   [b4]|[b5]|[b6]
+5 |
+6 |
+7 |   [c1]        [d1]|[d2]|[d3]
+8 |   [c2]        [d4]|[d5]|[d6]
+```
+
+Input time: now
+
+
+
 _________________________
 
 
