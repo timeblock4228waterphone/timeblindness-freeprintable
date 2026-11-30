@@ -11,10 +11,48 @@ You are here and that enough
 so it goes (letter number)= what you put in there
 
 
+
+the size(b5-j5)
+
+
+anotehr one
+
+from b4-j4
+
+another one
+
+b14-d17
+
+
+another one
+e10-h11
+
+
+
+another one
+
+f18-h19
+
+
+f14-g15
+
+as decoration
+c8=00
+
+d9=15
+
+c10=30
+
+b9=45
+
+
+
 this you put as the words
 
 
 the explaiton
+
+from b4-j4
 
 
 b4= INPUT TIME
@@ -40,6 +78,7 @@ I4=	Min Arrow	Clock-face minute arrow
 J4=	Block Value (or Min Arrow)	
 
 
+as decoration
 c8=00
 
 d9=15
@@ -53,7 +92,8 @@ b9=45
 
 this you put the 
 = and then add under what ever collum it is
-(b5-j5)
+
+the size(b5-j5)
 
 b5 =NOW()
 
@@ -96,6 +136,8 @@ E11	=IF(AND($J$5>=270,$J$5<=314),"X","")
 F11	=IF(AND($J$5>=315,$J$5<=359),"X","")
 G11	=IF(AND($J$5>=360,$J$5<=404),"X","")
 H11	=IF(AND($J$5>=405,$J$5<=449),"X","")
+
+f14-g15
 
 
 **F14** | `=IF($C$5=1,$H$5,"")` |
