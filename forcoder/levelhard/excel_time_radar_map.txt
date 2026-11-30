@@ -10,31 +10,14 @@ You are here and that enough
 
 so it goes (letter number)= what you put in there
 
+B4:J4 — descriptive words/headings.
+B5:J5 — live time and calculated values.
+B14:D17 — 3 × 4 arrow-position grid.
+E10:H11 — 4 × 2 block-value grid.
+F18:H19 — 3 × 2 minute-arrow grid.
+F14:G15 — 2 × 2 quarter-arrow grid.
+C8, D9, C10, B9 — decorative clock positions.
 
-
-the size(b5-j5)
-
-
-anotehr one
-
-from b4-j4
-
-another one
-
-b14-d17
-
-
-another one
-e10-h11
-
-
-
-another one
-
-f18-h19
-
-
-f14-g15
 
 as decoration
 c8=00
