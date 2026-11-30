@@ -5,6 +5,49 @@ read this part. below is 100% useless because it dumping ground for version of t
 basicly where old template goes
 
 
+
+Use 24-hour H (00–23). If H = 00, treat as 24.
+Solve H = 6(a - 1) + b (a = 1–4, b = 1–6).
+
+Round M down to the nearest 5 (M5: 00, 05, 10... 55). If M5 = 00, treat as 60.
+Solve M5 = 30(c - 1) + 5d (c = 1–2, d = 1–6).
+
+Replace the 4 active slot IDs (for a, b, c, and d) with [X] and all other slots with [ ]. Output ONLY in this exact format:
+
+a|b|c|d
+
+```text
+
+
+  [a1]|[a3]   [b1]|[b2]|[b3]
+  [a2]|[a4]   [b4]|[b5]|[b6]
+
+
+  [c1]        [d1]|[d2]|[d3]
+  [c2]        [d4]|[d5]|[d6]
+```
+
+
+Apply these strict replacement rules:
+1. Replace `<a_val>|<b_val>|<c_val>|<d_val>` with the 4 solved numbers.
+2. Replace the **4 matching active slot IDs** with `[X]`.
+3. Replace the remaining **14 inactive slot IDs** with `[ ]`.
+4. Output **only** the populated ```text code block—no commentary, no zone headers, and no remaining `a1`–`d6` labels.
+
+
+
+
+
+
+Use 24-hour H (00–23). If H = 00, treat as 24.
+Solve H = 6(a - 1) + b (a = 1–4, b = 1–6).
+
+Round M down to the nearest 5 (M5: 00, 05, 10... 55). If M5 = 00, treat as 60.
+Solve M5 = 30(c - 1) + 5d (c = 1–2, d = 1–6).
+layout in this exact format:
+a|b|c|d
+
+
 [a] |[b]
 [c]|[d]
 
