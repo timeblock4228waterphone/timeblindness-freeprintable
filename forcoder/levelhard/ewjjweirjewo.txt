@@ -14,7 +14,7 @@
 ## STEP 1: ALGEBRA (CLOCK <-> A|B|C|D -> t)
 - **From Clock (`HH:MM`):**
   - Use 24-hour `H` (`00–23`). If `H = 00`, treat as `24`. Solve `H = 6(A - 1) + B` (`A = 1–4`, `B = 1–6`).
-  - Round `M` down to nearest 5 (`M5`: `00, 05, 10... 55`). If `M5 = 00`, treat as `60`. Solve `M5 = 30(C - 1) + 5D` (`C = 1–2`, `D = 1–6`).
+  - Compute `M5 = M - (M mod 5)`. If `M5 = 00`, treat as `60`. Solve `M5 = 30(C - 1) + 5D` (`C = 1–2`, `D = 1–6`).
 - **From Seed (`A|B|C|D` -> `t`):**
   - `H = 6(A - 1) + B` (if `24`, reset to `00`).
   - `M5 = 30(C - 1) + 5D` (if `60`, reset to `00`).
