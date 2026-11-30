@@ -27,6 +27,8 @@ a|b|c|d
   [c2]        [d4]|[d5]|[d6]
 ```
 
+time now
+
 
 Apply these strict replacement rules:
 1. Replace `<a_val>|<b_val>|<c_val>|<d_val>` with the 4 solved numbers.
