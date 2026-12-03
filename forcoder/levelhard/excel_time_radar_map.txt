@@ -1,5 +1,7 @@
 below is the what you put into excel sheet
 
+it is output from the notecard.txt but just in way so you can put itnot exceel sheet so it update .
+
 for example
 
 in 
