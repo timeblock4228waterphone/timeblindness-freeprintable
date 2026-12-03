@@ -84,7 +84,7 @@ b5 =NOW()
 | **D5** | Block Hour (`b`: 1–6) | `=MOD(IF(HOUR(B5)=0,24,HOUR(B5))-1,6)+1 |
 | **E5** | Half-Hour (`c`: 1–2) | `=INT((IF(FLOOR(MINUTE(B5),5)=0,60,FLOOR(MINUTE(B5),5))-1)/30)+1` |
 | **F5** | 5-Min Step (`d`: 1–6) | `=INT(MOD(IF(FLOOR(MINUTE(B5),5)=0,60,FLOOR(MINUTE(B5),5))-1,30)/5)+1` |
-| **G5** | Combined Code (`a\|b\|c\|d`) | `=C5&"\|"&D5&"\|"&E5&"\|"&F5` |
+| **G5** | Combined Code (`a\|b\|c\|d`) | `=C5&"|"&D5&"|"&E5&"|"&F5|
 | **H5** | Hour Arrow (`b`) | `=CHOOSE(D5,"↖","↑","↗","↙","↓","↘")` |
 | **I5** | Minute Clock Arrow (`c,d`) | `=CHOOSE(E5*6+F5-6,"↑","↑","→","→","→","↓","↓","↓","←","←","←","↑")` |
 | **J5** | Continuous Block Value | `=60*D5+MOD(30*(E5-1)+5*F5,60)+IF(60*D5+MOD(30*(E5-1)+5*F5,60)<90,360,0)` |
