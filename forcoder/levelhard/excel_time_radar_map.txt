@@ -50,6 +50,8 @@ J4=	Block Value (or Min Arrow)	Continuous 6-hour offset (90–445)
 
 what you put underneath
 
+put in as text only
+
 b4= INPUT TIME
 c4 =A (1-4)
 D4=	B (1-6)
@@ -92,7 +94,7 @@ b5 =NOW()
 
 
 
-b14-d17
+draw a border around b14-d17
 
 
 
@@ -109,7 +111,7 @@ b14-d17
 • C17: =IF(AND($E$5=2,$F$5=5),$H$5,"")
 • D17: =IF(AND($E$5=2,$F$5=6),$H$5,"")
 
-e10-h11
+draw a border around e10-h11
 
 E10	=IF(AND($J$5>=90,$J$5<=134),"X","")
 F10	=IF(AND($J$5>=135,$J$5<=179),"X","")
