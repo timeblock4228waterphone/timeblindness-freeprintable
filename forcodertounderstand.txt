@@ -50,8 +50,7 @@ Input time: now
 _________________________
 
 
--Map the given time into these 6 grids inside a single code block. Keep all template text, brackets, and spacing intact; only highlight active slots using the exact rules below.
-Vars:
+
 
 ---
 
