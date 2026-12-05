@@ -67,22 +67,20 @@ Row 2: 4:30 | 5:15 | 6:00 | 6:45
 
 .
 
-## 2. SPACE JAMMER (`A|B|C|D` -> 4×3 Grid)
-* **Rule:** Replace the active hour number with `X` *(use `X ` with a trailing space for `10`, `11`, or `12`)* and replace the active minute number with `X `; preserve all inactive numbers and spacing.
-* **Coordinate Map:**
-  * **Left Number (`A|B` -> Hour `1–12`):**
-    * **If `A = 1` or `3` (`R1–R2`):** `B=1` -> `1` (`R1C1`) | `B=2` -> `2` (`R1C2`) | `B=3` -> `3` (`R1C3`) | `B=4` -> `4` (`R2C1`) | `B=5` -> `5` (`R2C2`) | `B=6` -> `6` (`R2C3`)
-    * **If `A = 2` or `4` (`R3–R4`):** `B=1` -> `7` (`R3C1`) | `B=2` -> `8` (`R3C2`) | `B=3` -> `9` (`R3C3`) | `B=4` -> `10` (`R4C1`) | `B=5` -> `11` (`R4C2`) | `B=6` -> `12` (`R4C3`)
-  * **Right Number (`C|D` -> Minute `05–00`):**
-    * **If `C = 1` (`R1–R2`):** `D=1` -> `05` (`R1C1`) | `D=2` -> `10` (`R1C2`) | `D=3` -> `15` (`R1C3`) | `D=4` -> `20` (`R2C1`) | `D=5` -> `25` (`R2C2`) | `D=6` -> `30` (`R2C3`)
-    * **If `C = 2` (`R3–R4`):** `D=1` -> `35` (`R3C1`) | `D=2` -> `40` (`R3C2`) | `D=3` -> `45` (`R3C3`) | `D=4` -> `50` (`R4C1`) | `D=5` -> `55` (`R4C2`) | `D=6` -> `00` (`R4C3`)
-* **Template:**
+## 3x4 Space Jammer
+* **Math:**
+  * `h` = `H24 mod 12` *(if `0`, use `12`)*
+  * `m_str` = two-digit `M5` (`"05"` to `"55"`, or `"00"` if `M5 = 60`)
+* **Find & Replace (do NOT count rows or columns):**
+  1. Find `[h,` in the template below and replace it with `[X,` *(or `[X ,` if `h` is `10`, `11`, or `12`)*.
+  2. Find `, m_str]` in the template below and replace it with `, X ]`.
+  3. Leave everything else untouched.
+
 ```text
-[1, 05]  | [2, 10]  | [3, 15]
-[4, 20]  | [5, 25]  | [6, 30]
-[7, 35]  | [8, 40]  | [9, 45]
-[10, 50] | [11, 55] | [12, 00]
-```
+R1: [1, 05] | [2, 10] | [3, 15]
+R2: [4, 20] | [5, 25] | [6, 30]
+R3: [7, 35] | [8, 40] | [9, 45]
+R4: [10, 50] | [11, 55] | [12, 00]
 
 
 
@@ -93,6 +91,18 @@ Row 2: 4:30 | 5:15 | 6:00 | 6:45
 H24: [1–6] | [7–12] | [13–18] | [19–24]
 M: [1–30] | [31–60]
 ```
+
+2x3 Split-Cell Grid
+* **Math:**
+  * `h` = `H24 mod 12` *(if `0`, use `12`)*
+  * `m_str` = two-digit `M5` (`"05"` to `"55"`, or `"00"` if `M5 = 60`)
+* **Find & Replace (do NOT count cells):**
+  1. In the left side of a cell (`[ x,y /`), find the exact hour number `h` (`1`–`12`) and replace it with `X` *(keep exact width: `10`->`X `, `11`->`X `, `12`->`X `, or single digits `1`–`9`->`X`)*.
+  2. In the right side of a cell (`/ mm,nn ]`), find the exact 2-digit minute string `m_str` (`05`–`00`) and replace it with `X ` *(if `m_str` is at the end before ` ]`, use `X` so `30,00 ]` becomes `30,X ]`)*.
+
+```text
+[ 1,7 / 05,35 ] | [ 2,8 / 10,40 ] | [ 3,9 / 15,45 ]
+[ 4,10 / 20,50 ] | [ 5,11 / 25,55 ] | [ 6,12 / 30,00 ]
 
 ## 4. GRID MAP (`A|B|C|D` -> 2×3)
 * **Rule:**
