@@ -74,15 +74,12 @@ Row 2: 4:30 | 5:15 | 6:00 | 6:45
 
 .
 
-## 3x4 Space Jammer
-* **Math:**
-  * `h` = `H24 mod 12` *(if `0`, use `12`)*
-  * `m_str` = two-digit `M5` (`"05"` to `"55"`, or `"00"` if `M5 = 60`)
-* **Find & Replace (do NOT count rows or columns):**
-  1. Find `[h,` in the template below and replace it with `[X,` *(or `[X ,` if `h` is `10`, `11`, or `12`)*.
-  2. Find `, m_str]` in the template below and replace it with `, X ]`.
-  3. Leave everything else untouched.
-
+# 3x4 Space Jammer
+1. Calculate `h = H24 mod 12` (if `0`, use `12`) and `m_str` = two-digit `M5` (`"05"` to `"55"`, or `"00"` for `:00`).
+2. Write down the TWO exact replacements to make:
+   - Hour swap: `[h,` -> `[X,` (use `[X ,` only if `h` has 2 digits)
+   - Minute swap: `, m_str]` -> `, X ]`
+3. Copy the template below, apply ONLY those two swaps, and verify that **exactly two `X`s** appear in the final grid:
 ```text
 R1: [1, 05] | [2, 10] | [3, 15]
 R2: [4, 20] | [5, 25] | [6, 30]
