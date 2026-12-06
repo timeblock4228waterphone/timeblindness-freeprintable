@@ -14,6 +14,22 @@ next there will be thing called notecardtxt and steve time arrow those are the b
 
 ║ 
 
+
+DISPLAY NORMALIZATION:
+H24 = 24 -> 00
+M5  = 60 -> 00
+
+For time reconstruction:
+hour = H24 mod 24
+minute = M5 mod 60
+
+t = 60(hour) + minute
+
+//
+M_compass = M5 mod 60
+a = floor(M_compass / 15) + 1
+b = M_compass mod 15
+
 below is the cheat shee
 
 it is called rest and breathe
