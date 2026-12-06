@@ -1,32 +1,25 @@
+## RULES (SINGLE TIMESTAMP ONLY)
+1. **Convert to 12-Hour Time (`H12:MM`):** Convert 24h `HH` to 12h `1–12` (`00` -> `12`, `13–23` -> `1–11`).
+2. **Find the 45-Minute Slot (`1–4` in the current 3-hour cycle):**
+   - **Slot 1 (`:30` start -> `↓`):** `1:30–2:14`, `4:30–5:14`, `7:30–8:14`, `10:30–11:14`
+   - **Slot 2 (`:15` start -> `→`):** `2:15–2:59`, `5:15–5:59`, `8:15–8:59`, `11:15–11:59`
+   - **Slot 3 (`:00` start -> `↑`):** `3:00–3:44`, `6:00–6:44`, `9:00–9:44`, `12:00–12:44`
+   - **Slot 4 (`:45` start -> `←`):** `3:45–4:29`, `6:45–7:29`, `9:45–10:29`, `12:45–1:29`
+3. **Target Box (`B1–B12`):** `B<SlotStartHour>` (the starting hour of the matching time range above).
 
-
-### Step 1: Solve the 45-Minute Slot (`s = 1–16`)
-- `T = (H24 × 60) + M` *(If `T < 90`, add `1440`; valid range is `90` to `1529`)*
-- Half-day `h` (`1–2`): `h = 1` if `90 ≤ T ≤ 809`; `h = 2` if `T ≥ 810`
-- Solve `T = 720(h - 1) + 45(s - 1) + 90 + m` *(where `h = 1–2`, `s = 1–16`, `m = 00–44`)*
-
-
-
-- **Slot (`s mod 4`) → `MinArrow`:**
-  - `s1` (`s mod 4 = 1`, `:30`) → `↓`
-  - `s2` (`s mod 4 = 2`, `:15`) → `→`
-  - `s3` (`s mod 4 = 3`, `:00`) → `↑`
-  - `s0` (`s mod 4 = 0`, `:45`) → `←`
-### Step 2: Solve the Slot Hour (`SlotHour = 1–12`)
-- Find the slot's start time: `SlotStart = 45(s - 1) + 90`
-- `SlotHour = floor(SlotStart / 60)` *(If `SlotHour > 12`, subtract `12`)*
-- `TargetBox = B<SlotHour>` *(Example: `s = 5` starts at `4:30`, so `SlotHour = 4` → `B4`)*
-
-
-### Step 3: Grid Render Rule
-Render the 4×3 grid below using a strict 4-character inner width inside every bracket (`[xxxx]`). Replace **ONLY** the Target Box label (`B1–B12`) with `  <MinArrow> ` (2 spaces + arrow + 1 space) and keep all other boxes unchanged:
+## OUTPUT FORMAT
+Print one line: `Time: [HH:MM] -> Slot [1–4] ([SlotStart]) -> Target: B[1–12] ([MinArrow])`
+Then render the 4×3 grid inside a ```` ```text ```` block (strict 4-char inner width `[xxxx]`). Replace **ONLY** the Target Box label (`B1–B12`) with `  <MinArrow> ` (2 spaces + arrow + 1 space) and keep all other boxes unchanged:
 
 Row 1 [ B1 ] | [ B2 ] | [ B3 ]
 Row 2 [ B4 ] | [ B5 ] | [ B6 ]
 Row 3 [ B7 ] | [ B8 ] | [ B9 ]
 Row 4 [ B10] | [ B11] | [ B12]
 
-INPUT TIME: now
+## TRIGGER
+- **INPUT TIME:** now (use user's current 24h `HH:MM`)
+
+
 
 
 
