@@ -59,20 +59,25 @@ _________________________
 
 
 
-* **Seed Math (24-Hour):**
-  * Treat `H24 = 00` as `24`; round `M` down to nearest 5 (`M5`, treat `00` as `60`).
-  * `A = ceil(H24 / 6)`, `B = ((H24 - 1) mod 6) + 1`
-  * `C = ceil(M5 / 30)`, `D = (((M5 / 5) - 1) mod 6) + 1`
-  * Output seed: `A|B|C|D`
+### 1. Seed Math (`A|B|C|D`)
+- Convert 24h `HH` (`00`–`23`) to `H24` (`00` -> `24`).
+- Round `MM` down to the nearest 5 (`M5`; treat `00`–`04` as `60`).
+- `A = ceil(H24 / 6)` *(1–4)*
+- `B = ((H24 - 1) mod 6) + 1` *(1–6)*
+- `C = ceil(M5 / 30)` *(1–2)*
+- `D = (((M5 / 5) - 1) mod 6) + 1` *(1–6)*
+- **Seed:** `A|B|C|D`
 
-# 1. 45 minute (Slot `k`, 1–8)
-* **Math:** `k = floor(((60 * H24 + M5 - 90) mod 360) / 45) + 1` *(if `< 0`, add `360` before dividing; use `M5 = 0` for `:00`)*.
-* **Rule:** Replace **only** the `k`-th 4-character anchor (1–8, left-to-right, top-to-bottom) with `[X ]`; keep all spacing and inactive labels intact.
+### 2. 45-Minute CODGRID (`B|C|D` -> Slot `k = 1–8`)
+- `M_cod = 30(C - 1) + 5D` *(if `60`, use `0`)*
+- `t_cod = 60B + M_cod` *(if `t_cod < 90`, add `360`)*
+- `k = floor((t_cod - 90) / 45) + 1` *(1–8)*
+- **Render Rule:** In the 2×4 template below, replace **ONLY** the `k`-th 4-character anchor (1–8, left-to-right, top-to-bottom) with `[X ]`; keep all spacing and inactive labels intact:
+
 ```text
 Row 1: 1:30 | 2:15 | 3:00 | 3:45
 Row 2: 4:30 | 5:15 | 6:00 | 6:45
-
-.
+```
 
 # 3x4 Space Jammer
 1. Calculate `h = H24 mod 12` (if `0`, use `12`) and `m_str` = two-digit `M5` (`"05"` to `"55"`, or `"00"` for `:00`).
