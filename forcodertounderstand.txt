@@ -11,51 +11,20 @@ thank you for staying.
 
 
 _________________________
-Get the current time (`H24` = 0–23, `M` = 0–59), compute these variables, and output all 6 grids inside code blocks so brackets never break:
 
 **Math Variables:**
 - `h = ((H24 + 11) mod 12) + 1`  *(12-hour format: 1–12)*
 - `M5 = 5 × floor(M / 5)`  *(2-digit format: `00`, `05`, `10`... `55`)*
 - `T = ((H24 × 60 + M - 90) mod 1440) + 90`  *(shifted minutes: 90–1529)*
 
-### 1. 45-Minute CODGRID
-Solve `T = 360(a - 1) + 45(b - 1) + 90 + c` `[a=1–4, b=1–8, c=0–44]`.
-Replace slot `b` (1–8, reading left-to-right, top-to-bottom) with `[X ]`:
-```text
-Row 1: 1:30 | 2:15 | 3:00 | 3:45
-Row 2: 4:30 | 5:15 | 6:00 | 6:45
-```
-
-### 2. 3x4 Space Jammer
-Swap `[h,` -> `[X,` (use `[X ,` if `h` is 10–12) and `, M5]` -> `, X ]`. Verify exactly 2 `X`s:
-```text
-R1: [1, 05] | [2, 10] | [3, 15]
-R2: [4, 20] | [5, 25] | [6, 30]
-R3: [7, 35] | [8, 40] | [9, 45]
-R4: [10, 50] | [11, 55] | [12, 00]
-```
-
-### 3. 4 PART 2 PART
+### 1. 4 PART 2 PART
 Replace active `H24` bucket (`00`=`24`) and active `M` bucket (`00`=`60`) with `[ X ]`:
 ```text
 H24: [1–6] | [7–12] | [13–18] | [19–24]
 M: [1–30] | [31–60]
 ```
 
-### 4. 2x3 Split-Cell Grid
-Left of `/`: swap `h` with `X` (`10–12` -> `X `). Right of `/`: swap `M5` with `X ` (or `X` if before ` ]`):
-```text
-[ 1,7 / 05,35 ] | [ 2,8 / 10,40 ] | [ 3,9 / 15,45 ]
-[ 4,10 / 20,50 ] | [ 5,11 / 25,55 ] | [ 6,12 / 30,00 ]
-```
-
-### 5. 15 MIN COMPASS
-Replace matching 15m quadrant (`00`=`0–14`, `15`=`15–29`, `30`=`30–44`, `45`=`45–59`) with `[X]`:
-```text
-[00] | [15] | [30] | [45]
-```
-
-### 6. 2x4 HOURS
+### 2. 2x4 HOURS
 Swap `H24` (`00` for midnight) with `X` (`10–23` or `00` -> `X `). Verify 1 `X`:
 ```text
 [1, 2, 3] | [13, 14, 15]
@@ -64,7 +33,39 @@ Swap `H24` (`00` for midnight) with `X` (`10–23` or `00` -> `X `). Verify 1 `X
 [10, 11, 12] | [22, 23, 00]
 ```
 
+### 3. 45-Minute CODGRID
+Solve `T = 360(a - 1) + 45(b - 1) + 90 + c` `[a=1–4, b=1–8, c=0–44]`.
+Replace slot `b` (1–8, reading left-to-right, top-to-bottom) with `[X ]`:
+```text
+Row 1: 1:30 | 2:15 | 3:00 | 3:45
+Row 2: 4:30 | 5:15 | 6:00 | 6:45
+```
+
+### 4. 3x4 Space Jammer
+Swap `[h,` -> `[X,` (use `[X ,` if `h` is 10–12) and `, M5]` -> `, X ]`. Verify exactly 2 `X`s:
+```text
+R1: [1, 05] | [2, 10] | [3, 15]
+R2: [4, 20] | [5, 25] | [6, 30]
+R3: [7, 35] | [8, 40] | [9, 45]
+R4: [10, 50] | [11, 55] | [12, 00]
+```
+
+### 5. 2x3 Split-Cell Grid
+Left of `/`: swap `h` with `X` (`10–12` -> `X `). Right of `/`: swap `M5` with `X ` (or `X` if before ` ]`):
+```text
+[ 1,7 / 05,35 ] | [ 2,8 / 10,40 ] | [ 3,9 / 15,45 ]
+[ 4,10 / 20,50 ] | [ 5,11 / 25,55 ] | [ 6,12 / 30,00 ]
+```
+
+### 6. 15 MIN COMPASS
+Replace matching 15m quadrant (`00`=`0–14`, `15`=`15–29`, `30`=`30–44`, `45`=`45–59`) with `[X ]`:
+```text
+1|         [00]
+2|   [45]   |   [15]
+3|         [30]
 time now
+
+
 
 
 
