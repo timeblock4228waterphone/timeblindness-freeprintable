@@ -1,40 +1,4 @@
 
-/////if you are reading this this is a sign that this is\
-still in work in progress this thing and needding editning\\
-
-
-
-
-first part is just for reading when it say part 1 that the meat of it
-
-there is a pdf called 6_9_breakdown it okay if you dont see it or dont want to open it
-
-next there will be thing called notecardtxt and steve time arrow those are the basic to for idea
-
-
-║ 
-
-
-DISPLAY NORMALIZATION:
-H24 = 24 -> 00
-M5  = 60 -> 00
-
-For time reconstruction:
-hour = H24 mod 24
-minute = M5 mod 60
-
-t = 60(hour) + minute
-
-//
-M_compass = M5 mod 60
-a = floor(M_compass / 15) + 1
-b = M_compass mod 15
-
-below is the cheat shee
-
-it is called rest and breathe
-
-and the longer title would be
 
 what time is it . it is time to breath . your worth is not tied to producitvity.
 
@@ -71,120 +35,74 @@ Input time: now
 
 
 _________________________
+Get the current time (`H24` = 0–23, `M` = 0–59), compute these variables, and output all 6 grids inside code blocks so brackets never break:
+
+**Math Variables:**
+- `h = ((H24 + 11) mod 12) + 1`  *(12-hour format: 1–12)*
+- `M5 = 5 × floor(M / 5)`  *(2-digit format: `00`, `05`, `10`... `55`)*
+- `T = ((H24 × 60 + M - 90) mod 1440) + 90`  *(shifted minutes: 90–1529)*
+
 ### 1. 45-Minute CODGRID
-H=hours
-Wrap `h` into 1–6 (`7=1, 8=2, 9=3, 10=4, 11=5, 12=6`), match `h:M` to its 45m window, and replace ONLY that label with `[X ]`:
-Windows: 1:30–2:14 | 2:15–2:59 | 3:00–3:44 | 3:45–4:29 | 4:30–5:14 | 5:15–5:59 | 6:00–6:44 | 6:45–1:29
+Solve `T = 360(a - 1) + 45(b - 1) + 90 + c` `[a=1–4, b=1–8, c=0–44]`.
+Replace slot `b` (1–8, reading left-to-right, top-to-bottom) with `[X ]`:
+```text
 Row 1: 1:30 | 2:15 | 3:00 | 3:45
 Row 2: 4:30 | 5:15 | 6:00 | 6:45
+```
 
 ### 2. 3x4 Space Jammer
 Swap `[h,` -> `[X,` (use `[X ,` if `h` is 10–12) and `, M5]` -> `, X ]`. Verify exactly 2 `X`s:
+```text
 R1: [1, 05] | [2, 10] | [3, 15]
 R2: [4, 20] | [5, 25] | [6, 30]
 R3: [7, 35] | [8, 40] | [9, 45]
 R4: [10, 50] | [11, 55] | [12, 00]
+```
 
 ### 3. 4 PART 2 PART
 Replace active `H24` bucket (`00`=`24`) and active `M` bucket (`00`=`60`) with `[ X ]`:
+```text
 H24: [1–6] | [7–12] | [13–18] | [19–24]
 M: [1–30] | [31–60]
+```
 
 ### 4. 2x3 Split-Cell Grid
 Left of `/`: swap `h` with `X` (`10–12` -> `X `). Right of `/`: swap `M5` with `X ` (or `X` if before ` ]`):
+```text
 [ 1,7 / 05,35 ] | [ 2,8 / 10,40 ] | [ 3,9 / 15,45 ]
 [ 4,10 / 20,50 ] | [ 5,11 / 25,55 ] | [ 6,12 / 30,00 ]
+```
 
 ### 5. 15 MIN COMPASS
 Replace matching 15m quadrant (`00`=`0–14`, `15`=`15–29`, `30`=`30–44`, `45`=`45–59`) with `[X]`:
+```text
 [00] | [15] | [30] | [45]
+```
 
 ### 6. 2x4 HOURS
 Swap `H24` (`00` for midnight) with `X` (`10–23` or `00` -> `X `). Verify 1 `X`:
-[1, 2, 3] | [13, 14, 15]
-[4, 5, 6] | [16, 17, 18]
-[7, 8, 9] | [19, 20, 21]
-[10, 11, 12] | [22, 23, 00]
-
-
-
-
-
-### 1. Seed Math (`A|B|C|D`)
-- Convert 24h `HH` (`00`–`23`) to `H24` (`00` -> `24`).
-- Round `MM` down to the nearest 5 (`M5`; treat `00`–`04` as `60`).
-- `A = ceil(H24 / 6)` *(1–4)*
-- `B = ((H24 - 1) mod 6) + 1` *(1–6)*
-- `C = ceil(M5 / 30)` *(1–2)*
-- `D = (((M5 / 5) - 1) mod 6) + 1` *(1–6)*
-- **Seed:** `A|B|C|D`
-
-### 2. 45-Minute CODGRID (`B|C|D` -> Slot `k = 1–8`)
-- `M_cod = 30(C - 1) + 5D` *(if `60`, use `0`)*
-- `t_cod = 60B + M_cod` *(if `t_cod < 90`, add `360`)*
-- `k = floor((t_cod - 90) / 45) + 1` *(1–8)*
-- **Render Rule:** In the 2×4 template below, replace **ONLY** the `k`-th 4-character anchor (1–8, left-to-right, top-to-bottom) with `[X ]`; keep all spacing and inactive labels intact:
-
-```text
-Row 1: 1:30 | 2:15 | 3:00 | 3:45
-Row 2: 4:30 | 5:15 | 6:00 | 6:45
-```
-
-# 3x4 Space Jammer
-1. Calculate `h = H24 mod 12` (if `0`, use `12`) and `m_str` = two-digit `M5` (`"05"` to `"55"`, or `"00"` for `:00`).
-2. Write down the TWO exact replacements to make:
-   - Hour swap: `[h,` -> `[X,` (use `[X ,` only if `h` has 2 digits)
-   - Minute swap: `, m_str]` -> `, X ]`
-3. Copy the template below, apply ONLY those two swaps, and verify that **exactly two `X`s** appear in the final grid:
-```text
-R1: [1, 05] | [2, 10] | [3, 15]
-R2: [4, 20] | [5, 25] | [6, 30]
-R3: [7, 35] | [8, 40] | [9, 45]
-R4: [10, 50] | [11, 55] | [12, 00]
-
-
-
-## 3. 4 PART 2 PART
-* **Rule:** Replace the active `H24` range and active `M` range independently with `[ X ]` (`24 = 00`, `60 = 00`). Preserve inactive ranges.
-* **Template:**
-```text
-H24: [1–6] | [7–12] | [13–18] | [19–24]
-M: [1–30] | [31–60]
-```
-
-2x3 Split-Cell Grid
-* **Math:**
-  * `h` = `H24 mod 12` *(if `0`, use `12`)*
-  * `m_str` = two-digit `M5` (`"05"` to `"55"`, or `"00"` if `M5 = 60`)
-* **Find & Replace (do NOT count cells):**
-  1. In the left side of a cell (`[ x,y /`), find the exact hour number `h` (`1`–`12`) and replace it with `X` *(keep exact width: `10`->`X `, `11`->`X `, `12`->`X `, or single digits `1`–`9`->`X`)*.
-  2. In the right side of a cell (`/ mm,nn ]`), find the exact 2-digit minute string `m_str` (`05`–`00`) and replace it with `X ` *(if `m_str` is at the end before ` ]`, use `X` so `30,00 ]` becomes `30,X ]`)*.
-
-```text
-[ 1,7 / 05,35 ] | [ 2,8 / 10,40 ] | [ 3,9 / 15,45 ]
-[ 4,10 / 20,50 ] | [ 5,11 / 25,55 ] | [ 6,12 / 30,00 ]
-
-
-## 5. 15 MIN COMPASS
-* **Rule:** Replace **only** the matching quadrant `a` with `[X]`; preserve the exact text and spacing of the other three labels.
-* **Math:** Solve `M = 15(a - 1) + b` *(where `a = 1–4`, `b = 0–14`)*.
-* **Template (`a = 1–4`):**
-```text
-[00] | [15] | [30] | [45]
-```
-
-## 6. 2x4 HOURS
-1. Take the 24-hour number `H24` (`"1"`–`"9"`, `"10"`–`"23"`, or `"00"` for midnight).
-2. Write down the ONE exact swap to make:
-   - Hour swap: `H24` -> `X` *(use `X ` with a trailing space if `H24` has 2 characters: `10–23` or `00`)*.
-3. Copy the template below, apply ONLY that single swap, and verify that **only one `X`** appears:
 ```text
 [1, 2, 3] | [13, 14, 15]
 [4, 5, 6] | [16, 17, 18]
 [7, 8, 9] | [19, 20, 21]
 [10, 11, 12] | [22, 23, 00]
+```
 
 time now
+
+
+
+next dont read it if you dont want file 
+
+
+first part is just for reading when it say part 1 that the meat of it
+
+there is a pdf called 6_9_breakdown it okay if you dont see it or dont want to open it
+
+next there will be thing called notecardtxt and steve time arrow those are the basic to for idea
+
+
+
 ---------
 whene to use what 45 minute when you want timw to go 
 faster
