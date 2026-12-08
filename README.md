@@ -2,8 +2,10 @@
 
 
 
-#ADHD anchor Time-Blindness-Printable Public Domain
+#ADHD anchor Time-Blindness-Printable 
 # neurodiversity time friendly tool.
+
+[Anyone can copy, remix, build apps around, or share your clock-grid system with zero legal barriers.  |
 
 the whole thing is called
 
