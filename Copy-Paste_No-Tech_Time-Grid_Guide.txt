@@ -1,1 +1,29 @@
-hi
+FREE TO COPY & MAIL (CC0 1.0 Public Domain — No rights reserved)
+
+Feel free to copy-paste this text into a letter or print it on plain white paper to mail to anyone in a screen-free, zero-supply environment (no watch, phone, scissors, or tape needed).
+
+
+NO-TECH VERSION (1 Notecard + 1 Pen + 1 Salt Packet):
+1. Draw a 4×3 grid of minutes (05 to 00) and a 2×2 grid of 6-hour quarters (1–6, 7–12, 13–18, 19–24).
+2. Fold one corner of a salt packet into a sharp arrow tip.
+3. Place the salt packet on the current 5-minute box (round down).
+4. Aim the pointed tip to show which hour (1st to 6th) of that 6-hour quarter it is:
+   1st=↖  2nd=↑  3rd=↗  4th=↙  5th=↓  6th=↘
+
+This is how the day is split (you only need to draw this once—next time you won't need to redraw it):
+[ 1–6  ] [ 13–18 ]
+[ 7–12 ] [ 19–24 ]
+
+Hour Tip Directions:
+1st hour (1, 7, 13, 19) → aim Top-Left (↖)
+2nd hour (2, 8, 14, 20) → aim Straight Up (↑)
+3rd hour (3, 9, 15, 21) → aim Top-Right (↗)
+4th hour (4, 10, 16, 22) → aim Bottom-Left (↙)
+5th hour (5, 11, 17, 23) → aim Straight Down (↓)
+6th hour (6, 12, 18, 24) → aim Bottom-Right (↘)
+
+Minute Board (4×3):
+[ 05 ] [ 10 ] [ 15 ]
+[ 20 ] [ 25 ] [ 30 ]
+[ 35 ] [ 40 ] [ 45 ]
+[ 50 ] [ 55 ] [ 00 ]
