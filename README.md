@@ -194,7 +194,7 @@ things
 
 This is like time turn into time bar code
 
-Part 1 Turn any 24hr time into a 3-part code: AB + Emoji
+""Part 1 Turn any 24hr time into a 3-part code: AB + Emoji
 Step 1: Split the 24hr day into (H = 6(A - 1) + B)
 a = 1–4, b = 1–6
 
@@ -217,7 +217,7 @@ Output
 [a]|[b] |[arrow]|[c]|[d]
 
 Next part delete this part and type time now or time you want.
-(Time now or the time you want)
+(Time now or the time you want)""
 
 
 
