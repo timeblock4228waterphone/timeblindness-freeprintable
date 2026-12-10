@@ -189,7 +189,35 @@ if you dont want to click on link.
 then at tie a thread at the tail like this and fold it you can swing it around. or if hard to know how to use make it and give to an kid that can handle string and they will know how to swing it . the kid hold the thread and swing it .. <img width="931" height="693" alt="steve-fear-is-tomato" src="https://github.com/user-attachments/assets/330270a7-d0a5-4c5e-847e-66a5476b8bb9" />
 
 l
+things
 
+
+This is like time turn into time bar code
+
+Part 1 Turn any 24hr time into a 3-part code: AB + Emoji
+Step 1: Split the 24hr day into (H = 6(A - 1) + B)
+a = 1–4, b = 1–6
+
+H = exact current hour. Do NOT add 1, subtract 1, or offset H in any way .to 4 directions:
+
+Read cardully
+Step 2: Match the minutes to 4 directions:
+⬆️00-14 mins
+➡️15-29 mins
+⬇️30-44 mins
+⬅️45-59 mins then type the time you want.
+
+Then part 2
+
+Round M down to the nearest 5 (
+
+Solve M5 = 30(c - 1) + 5d (c = 1–2, d = 1–6).
+Output
+
+[a]|[b] |[arrow]|[c]|[d]
+
+Next part delete this part and type time now or time you want.
+(Time now or the time you want)
 
 
 
