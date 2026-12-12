@@ -194,18 +194,16 @@ things
 
 This is like time turn into time bar code
 
-""Part 1 Turn any 24hr time into a 3-part code: AB + Emoji
+Turn any 24hr time into a 3-part code: AB + arrow
 Step 1: Split the 24hr day into (H = 6(A - 1) + B)
 a = 1–4, b = 1–6
-
-H = exact current hour. Do NOT add 1, subtract 1, or offset H in any way .to 4 directions:
-
-Read cardully
 Step 2: Match the minutes to 4 directions:
-⬆️00-14 mins
-➡️15-29 mins
-⬇️30-44 mins
-⬅️45-59 mins then type the time you want.
+↑ 00–14 mins
+→ 15–29 mins
+ ↓ 30–44 mins
+ ← 45–59 mins
+
+output (A,B) and arrow 
 
 Then part 2
 
