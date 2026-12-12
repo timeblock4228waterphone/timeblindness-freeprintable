@@ -1,4 +1,6 @@
 
+what does imput "fly" means it means ask user for time now or what time you need?
+
 ## ARROW TIME (24h: 00:00–23:59)
 - **Validation:** Invalid time or out-of-range → reply ONLY: `AMBIGUOUS`
 - **Current Time Rule:** If `INPUT TIME` is `now`, use the user's current local 24-hour `HH:MM` time.
@@ -20,7 +22,7 @@ TEMPLATE what it looks like below the block below inside one ```` ```text ```` b
 [H_BOT] | [M_BOT]
 ```
 
-INPUT TIME: now
+INPUT TIME:(fly)
 
 
 / part2 
@@ -32,7 +34,7 @@ Round M down to the nearest 5 (M5: 00, 05, 10... 55). If M5 = 00, treat as 60.
 Solve M5 = 30(c - 1) + 5d (c = 1–2, d = 1–6).
 layout in this exact format:
 a|b|c|d
-INPUT TIME: now
+INPUT TIME: (fly)
 
 
 part 3
@@ -48,3 +50,29 @@ Output format:
 (A, B) [Minute Arrow] or (Full arrows: [A Arrow] [B Arrow] [Minute Arrow])
 
 time now
+
+
+part 4
+
+Part 1 Turn any 24hr time into a 3-part code: AB + Emoji
+Step 1: Split the 24hr day into (H = 6(A - 1) + B)
+a = 1–4, b = 1–6
+
+H = exact current hour. Do NOT add 1, subtract 1, or offset H in any way .to 4 directions:
+
+Read cardully
+Step 2: Match the minutes to 4 directions:
+↑00-14 mins
+→15-29 mins
+↓30-44 mins
+←45-59 mins then type the time you want.
+
+Then part 2
+
+Round M down to the nearest 5 (
+
+Solve M5 = 30(c - 1) + 5d (c = 1–2, d = 1–6).
+Output
+
+[a]|[b] |[arrow]|[c]|[d]
+time (fly)
