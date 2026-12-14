@@ -67,3 +67,28 @@ now just use only b1-b6. and then
 Input time: now
 
 
+H = 6(a - 1) + b (a = 1–4, b = 1–6).
+
+Map a to its arrow: 1 = ↖, 2 = ↙, 3 = ↗, 4 = ↘.
+Replace the active slot [b] with [arrow] and keep all other numbers in brackets. Output ONLY in this exact format:
+
+```text
+[1]|[2]|[3]
+[4]|[5]|[6]
+
+
+
+Use 24-hour H (00–23). If H = 00, treat as 24.
+ H = 6(a - 1) + b (a = 1–4, b = 1–6).
+
+Map a to its arrow: 1 = ↖, 2 = ↙, 3 = ↗, 4 = ↘.
+Replace the active slot [b] with [arrow]. For all other slots, remove ONLY the letter b and keep the square brackets around the number (e.g., [b1] becomes [1]). Output ONLY in this exact format:
+
+```text
+[b1]|[b2]|[b3]
+[b4]|[b5]|[b6]
+```
+
+
+```
+
