@@ -90,5 +90,19 @@ Replace the active slot [b] with [arrow]. For all other slots, remove ONLY the l
 ```
 
 
+Show the current 24-hour hour as a 6-slot clock grid.
+
+1. Take the current 24-hour hour H (from 00 to 23; if 00, use 24).
+2. Solve H = 6(a - 1) + b (where a is 1–4 and b is 1–6).
+3. Choose the arrow for a: 1 = ↖, 2 = ↙, 3 = ↗, 4 = ↘.
+4. In the grid below, put the arrow inside the matching slot (from [b1] to [b6]) and write the remaining slots simply as [1] through:
+
+```text
+[b1]|[b2]|[b3]
+[b4]|[b5]|[b6]
+```
+
+
+
 ```
 
