@@ -1,0 +1,135 @@
+# 11-Mode Hand & Grid Clock Master Guide
+
+## Master Math Variables
+- `H24`: 24-hour clock (`00–23`; treat `00` as `24` in Modes **1**, **10**, and **11**)
+- `h = ((H24 + 11) mod 12) + 1` *(12-hour format: `1–12`)*
+- `M5 = 5 × floor(M / 5)` *(`00`, `05`, `10`... `55`; treat `00` as `60` in Modes **1** and **11**)*
+- `q = floor(M / 15)` *(quarter-hour arrow: `0 = ↑`, `1 = →`, `2 = ↓`, `3 = ←`)*
+- `T = ((H24 × 60 + M - 90) mod 1440) + 90` *(shifted minutes: `90–1529`)*
+- `H = 6(a - 1) + b` *(6-hour quarter `a = 1–4`, hour slot `b = 1–6`)*
+- `M5_60 = 30(c - 1) + 5d` *(30-min half `c = 1–2`, 5-min slot `d = 1–6`, using `00 = 60`)*
+
+---
+
+## Quick Mode Selector (Energy & Time-Feel)
+- **Low Energy / Macro Grounding:** Mode 1 (4 Part 2 Part), Mode 6 (Open Book), Mode 10 (6-Hour Arrow Grid)
+- **Steady / Neutral Pacing:** Mode 5 (15-Min Compass), Mode 9 (3×2 Vertical Palm)
+- **Speed Up Time:** Mode 7 (45-Min CODGRID)
+- **Quick 30-Min Lookahead:** Mode 4 (2×3 Split-Cell Grid)
+- **Screen-Free / Physical Card:** Mode 2 (Curled Knuckle & 6-Arrow Map / Salt-Packet Notecard)
+- **One-Hand Emergency Check:** Mode 8 (Selfie-Grip 4×3)
+- **Full Precision / Master Lock:** Mode 3 (Two-Handed 12-Knuckle), Mode 11 (Seed Coordinate Lock)
+
+---
+
+## 1. 4 PART 2 PART (Whole-Finger Blocks)
+- **Anatomy:** Left hand fingers (`Pinky = 1–6`, `Ring = 7–12`, `Middle = 13–18`, `Index = 19–24`) + right hand finger pairs (`Pair 1 = 1–30`, `Pair 2 = 31–60`).
+- **Rule:** Replace active `H24` finger (`a = 1–4`) and active `M` half (`c = 1–2`, `00 = 60`) with `[ X ]`.
+
+```text
+Left Hand:  Pinky [1–6] | Ring [7–12] | Middle [ X ] | Index [19–24]
+Right Hand: Pair 1 [ X ] | Pair 2 [31–60]
+```
+
+## 2. Curled Left-Hand Knuckle & 6-Arrow Map (Notecard / Salt-Packet System)
+- **Anatomy:** `4×3` minute grid (`05–00`) + `b` hour arrow (`1=↖, 2=↑, 3=↗, 4=↙, 5=↓, 6=↘`).
+- **Rule:** Replace active `M5` slot with the `b` arrow (`b = 6` -> `↘`).
+
+```text
+[ 05 ] | [ 10 ] | [ 15 ]
+[ ↘  ] | [ 25 ] | [ 30 ]
+[ 35 ] | [ 40 ] | [ 45 ]
+[ 50 ] | [ 55 ] | [ 00 ]
+```
+
+## 3. Two-Handed 12-Knuckle Clock
+- **Anatomy:** Left hand (`12` joints) = `h` (`1–12`), right hand (`12` joints) = `M5` (`05–00`).
+- **Rule:** Mark active `h` (`6`) and `M5` (`20`) with `[X]`.
+
+```text
+Left (h):   [1][2][3] | [4][5][X] | [7][8][9] | [10][11][12]
+Right (M5): [05][10][15] | [X][25][30] | [35][40][45] | [50][55][00]
+```
+
+## 4. Middle + Ring Finger 2 × 3 Split-Cell Grid
+- **Anatomy:** Middle + ring fingers pressed together (`2×3 = 6` joints).
+- **Rule:** Left of `/`: swap `h` with `X`. Right of `/`: swap `M5` with `X`.
+
+```text
+[ 1,7 / 05,35 ] | [ 2,8 / 10,40 ] | [ 3,9 / 15,45 ]
+[ 4,10 / X ,50 ] | [ 5,11 / 25,55 ] | [ X,12 / 30,00 ]
+```
+
+## 5. Right-Palm 15-Minute Compass
+- **Anatomy:** Right palm facing you using the 4 edges (`Top = 00`, `Right = 15`, `Bottom = 30`, `Left = 45`).
+- **Rule:** Replace active 15-minute quadrant (`00`=`0–14`, `15`=`15–29`, `30`=`30–44`, `45`=`45–59`) with `[X ]`.
+
+```text
+1|         [00]
+2|   [45]   |   [X ]
+3|         [30]
+```
+
+## 6. "Open Book" 24-Hour Hands (2 × 4 Hours)
+- **Anatomy:** Both hands side-by-side facing you (`24` total joints: left hand = `1–12`, right hand = `13–24`).
+- **Rule:** Swap `H24` (`00` for midnight) with `X`.
+
+```text
+[1, 2, 3]    | [13, 14, 15]
+[4, 5, 6]    | [16, 17, X ]
+[7, 8, 9]    | [19, 20, 21]
+[10, 11, 12] | [22, 23, 00]
+```
+
+## 7. Backhand 45-Minute CODGRID (2 × 4)
+- **Anatomy:** Backhands facing you (`8` knuckle/ridge spots `B1–B8`).
+- **Rule:** Solve `T = 360(a - 1) + 45(b - 1) + 90 + c` (`a=1–4, b=1–8, c=0–44`); replace slot `b` (`b = 6`) with `[X ]`.
+
+```text
+Row 1: 1:30 | 2:15 | 3:00 | 3:45
+Row 2: 4:30 | [X ] | 6:00 | 6:45
+```
+
+## 8. Selfie-Grip 4 × 3 Hour Grid (`B1–B12`)
+- **Anatomy:** Right palm facing you like a selfie (`12` finger segments = `h` `1–12`) + quarter-hour arrow `q` (`↑ → ↓ ←`).
+- **Rule:** Replace active `B` slot (`B = h`) with arrow `q` (`h = 6`, `q = 1` -> `→`).
+
+```text
+[ 1 ] | [ 2 ] | [ 3 ]
+[ 4 ] | [ 5 ] | [ → ]
+[ 7 ] | [ 8 ] | [ 9 ]
+[10 ] | [11 ] | [12 ]
+```
+
+## 9. 3 Across × 2 Down Vertical Palm Grid
+- **Anatomy:** 3 horizontal palm columns × 2 vertical rows (`1,7–6,12`) + quarter-hour arrow `q` (`↑ → ↓ ←`).
+- **Rule:** `col = ((h - 1) mod 3) + 1`, `row = floor(((h - 1) mod 6) / 3) + 1`; replace active `h` with arrow `q`.
+
+```text
+[ 1,7 ]  | [ 2,8 ]  | [ 3,9 ]
+[ 4,10 ] | [ 5,11 ] | [ →,12 ]
+```
+
+## 10. Left-Palm 2 × 3 Arrow Grid (`H1–H6`)
+- **Anatomy:** Left palm facing you (`6` hour slots `b = 1–6`) + diagonal 6-hour block arrow `a` (`1=↖, 2=↙, 3=↗, 4=↘`).
+- **Rule:** Place arrow `a` (`a = 3` -> `↗`) inside slot `b` (`b = 6`).
+
+```text
+[1]|[2]|[3]
+[4]|[5]|[↗]
+```
+
+## 11. Seed Coordinate Lock (`a|b|c|d`)
+- **Anatomy:** Both hands locking the 4-part seed (`H = 6(a - 1) + b` and `M5_60 = 30(c - 1) + 5d`).
+- **Rule:** Replace the 4 active slot IDs (`a=3, b=6, c=1, d=4`) with `[X]` and keep the `1–8` ruler.
+
+```text
+1 | a|b|c|d
+2 |
+3 |   [1]|[X]   [1]|[2]|[3]
+4 |   [2]|[4]   [4]|[5]|[X]
+5 |
+6 |
+7 |   [X]        [1]|[2]|[3]
+8 |   [2]        [X]|[5]|[6]
+```
