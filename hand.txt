@@ -1,3 +1,5 @@
+if you see this it means it under construciotn
+
 # 11-Mode Hand & Grid Clock Master Guide
 
 ## Master Math Variables
@@ -132,4 +134,32 @@ Row 2: 4:30 | [X ] | 6:00 | 6:45
 6 |
 7 |   [X]        [1]|[2]|[3]
 8 |   [2]        [X]|[5]|[6]
+
 ```
+
+
+Hand blocks
+
+
+Knuckles
+
+
+Palm grids
+
+
+Arrows
+
+
+Compass
+
+
+CODGRID
+
+
+Open Book
+
+
+Selfie grip
+
+
+Seed lock
