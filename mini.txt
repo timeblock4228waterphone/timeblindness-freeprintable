@@ -104,5 +104,10 @@ Show the current 24-hour hour as a 6-slot clock grid.
 
 
 
+
 ```
+
+Left Hand:  Pinky [1–6] | Ring [7–12] | Middle [ X ] | Index [19–24]
+Right Hand: Pair 1 [ X ] | Pair 2 [31–60]
+
 
