@@ -24,7 +24,7 @@ if you see this it means it under construciotn
 
    LEFT HAND (Hours 1–12)                RIGHT HAND (Minutes 5–60)
    Palm   Base  Mid   Tip                Tip   Mid   Base   Palm
- .--.                                                           .--.
+ .--.thumb                                                           .--. thumb
 
  |  |--- [ 1 ] [ 2 ] [ 3 ]  (Idx)       [15 ] [10 ] [05 ] ---|  |
  |  |--- [ 4 ] [ 5 ] [ 6 ]  (Mid)       [30 ] [25 ] [20 ] ---|  |
