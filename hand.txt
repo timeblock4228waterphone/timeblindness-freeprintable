@@ -1,5 +1,56 @@
 if you see this it means it under construciotn
 
+
+         |  |  |  |
+       .-+--+--+--+-.
+
+       |    [00]    |
+   [45]|            |[15]
+
+       |    [30]    |
+       '------------'
+
+
+   LEFT HAND (Hours)                  RIGHT HAND (Mins)
+ .--.                                                     .--.
+
+ |  |--- Idx [ 1–6  ]               [ 1–30  ] Idx+Mid ---|  |
+ |  |--- Mid [ 7–12 ]                                    |  |
+ |  |--- Rng [13–18 ]               [ 31–60 ] Rng+Pnk ---|  |
+ |  |--- Pnk [19–24 ]                                    |  |
+ '--'                                                     '--'
+
+
+
+   LEFT HAND (Hours 1–12)                RIGHT HAND (Minutes 5–60)
+   Palm   Base  Mid   Tip                Tip   Mid   Base   Palm
+ .--.                                                           .--.
+
+ |  |--- [ 1 ] [ 2 ] [ 3 ]  (Idx)       [15 ] [10 ] [05 ] ---|  |
+ |  |--- [ 4 ] [ 5 ] [ 6 ]  (Mid)       [30 ] [25 ] [20 ] ---|  |
+ |  |--- [ 7 ] [ 8 ] [ 9 ]  (Rng)       [45 ] [40 ] [35 ] ---|  |
+ |  |--- [10 ] [11 ] [12 ]  (Pnk)       [00 ] [55 ] [50 ] ---|  |
+ '--'                                                           '--'
+
+
+   LEFT BACKHAND        RIGHT BACKHAND
+  [1:30]  [2:15]       [3:00]  [3:45]   <- Knuckles
+  [4:30]  [5:15]       [6:00]  [6:45]   <- Back of Hand
+
+
+   LEFT HAND (Hours 1–12)                RIGHT HAND (Hours 13–24)
+   Palm   Base  Mid   Tip                Tip   Mid   Base   Palm
+ .--.                                                           .--.
+
+ |  |--- [ 1 ] [ 2 ] [ 3 ]  (Idx)       [13 ] [14 ] [15 ] ---|  |
+ |  |--- [ 4 ] [ 5 ] [ 6 ]  (Mid)       [16 ] [17 ] [18 ] ---|  |
+ |  |--- [ 7 ] [ 8 ] [ 9 ]  (Rng)       [19 ] [20 ] [21 ] ---|  |
+ |  |--- [10 ] [11 ] [12 ]  (Pnk)       [22 ] [23 ] [00 ] ---|  |
+ '--'                                                           '--'
+
+
+
+
 # 11-Mode Hand & Grid Clock Master Guide
 
 ## Master Math Variables
