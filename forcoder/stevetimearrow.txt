@@ -40,7 +40,12 @@ INPUT TIME: (fly)
 part 3
 
 
-this acts like a star for time. how it works that you put into lets say you have somthing you want to start. you open a document. then you copy the algra below and copy it. there is two verison one where there is just arrow. and the other one with number and arrow. you just copy . that copy would show that you started it. kinda like a star that you get for starting that doesnt care that you do . just that you started.
+this acts like a star for time. how it works that you put into lets say you have somthing you want to start.
+
+
+you open a document. then you copy the algra below and copy it. 
+
+there is two verison one where there is just arrow. and the other one with number and arrow. you just copy . that copy would show that you started it. kinda like a star that you get for starting that doesnt care that you do . just that you started.
 
 Turn current 24hr time into a 3-part Time Star (treat 00 and 24:00 as H = 24, do not add/subtract offsets):
 - A (6-hr block): 1 = H 1–6 (↖) | 2 = H 7–12 (↙) | 3 = H 13–18 (↗) | 4 = H 19–24 (↘)
