@@ -39,17 +39,18 @@ INPUT TIME: (fly)
 
 part 3
 
-Turn any 24hr time into a 3-part code: AB + arrow
-A & B (use exact H, treat 00 and 24:00 as H = 24):
+
+this acts like a star for time. how it works that you put into lets say you have somthing you want to start. you open a document. then you copy the algra below and copy it. there is two verison one where there is just arrow. and the other one with number and arrow. you just copy . that copy would show that you started it. kinda like a star that you get for starting that doesnt care that you do . just that you started.
+
+Turn current 24hr time into a 3-part Time Star (treat 00 and 24:00 as H = 24, do not add/subtract offsets):
 - A (6-hr block): 1 = H 1–6 (↖) | 2 = H 7–12 (↙) | 3 = H 13–18 (↗) | 4 = H 19–24 (↘)
 - B (Hour in block, H = 6(A-1) + B): 1 (↖) | 2 (↑) | 3 (↗) | 4 (↙) | 5 (↓) | 6 (↘)
 - Minutes: 00–14 (↑) | 15–29 (→) | 30–44 (↓) | 45–59 (←)
-Do not add/subtract offsets.
-Output format:
-(A, B) [Minute Arrow] or (Full arrows: [A Arrow] [B Arrow] [Minute Arrow])
 
-time now
-
+Output ONLY these two lines with zero extra text:
+Arrows: [A Arrow] [B Arrow] [Minute Arrow]
+Hybrid: (A, B) [Minute Arrow]
+ time now
 
 part 4
 
