@@ -76,12 +76,13 @@ if you see this it means it under construciotn
 ---
 
 ## 1. 4 PART 2 PART (Whole-Finger Blocks)
-- **Anatomy:** Left hand fingers (`Pinky = 1–6`, `Ring = 7–12`, `Middle = 13–18`, `Index = 19–24`) + right hand finger pairs (`Pair 1 = 1–30`, `Pair 2 = 31–60`).
+Left Hand:  Pinky [19–24] | Ring [13–18] | Middle [ 7-12 ] | Index [1-6]
+Right Hand: Index and middle [ 1-30 ] | middle and pinky [31–60]
 - **Rule:** Replace active `H24` finger (`a = 1–4`) and active `M` half (`c = 1–2`, `00 = 60`) with `[ X ]`.
 
 ```text
-Left Hand:  Pinky [1–6] | Ring [7–12] | Middle [ X ] | Index [19–24]
-Right Hand: Pair 1 [ X ] | Pair 2 [31–60]
+Left Hand:  Pinky [19–24] | Ring [13–18] | Middle [ 7-12 ] | Index [1-6]
+Right Hand: Index and middle [ 1-30 ] | middle and pinky [31–60]
 ```
 
 ## 2. Curled Left-Hand Knuckle & 6-Arrow Map (Notecard / Salt-Packet System)
