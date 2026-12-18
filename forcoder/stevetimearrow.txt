@@ -47,6 +47,16 @@ you open a document. then you copy the algra below and copy it.
 
 there is two verison one where there is just arrow. and the other one with number and arrow. you just copy . that copy would show that you started it. kinda like a star that you get for starting that doesnt care that you do . just that you started.
 
+1. 6-Hr Block:  1–6 = ↖  |  7–12 = ↙  |  13–18 = ↗  |  19–24 = ↘
+2. Hour Slot:   1 = ↖  |  2 = ↑  |  3 = ↗  |  4 = ↙  |  5 = ↓  |  6 = ↘
+3. 15-Min Qtr:  :00 = ↑  |  :15 = →  |  :30 = ↓  |  :45 = ←
+
+
+Example: 13:00 (1:00 PM) = ↗ ↖ ↑ (or 3,1 ↑)
+— No adding hours! 13 is just the 1st hour inside the 13–18 block.
+
+
+
 Turn current 24hr time into a 3-part Time Star (treat 00 and 24:00 as H = 24, do not add/subtract offsets):
 - A (6-hr block): 1 = H 1–6 (↖) | 2 = H 7–12 (↙) | 3 = H 13–18 (↗) | 4 = H 19–24 (↘)
 - B (Hour in block, H = 6(A-1) + B): 1 (↖) | 2 (↑) | 3 (↗) | 4 (↙) | 5 (↓) | 6 (↘)
@@ -56,6 +66,10 @@ Output ONLY these two lines with zero extra text:
 Arrows: [A Arrow] [B Arrow] [Minute Arrow]
 Hybrid: (A, B) [Minute Arrow]
  time now
+
+
+
+
 
 part 4
 
