@@ -1,5 +1,7 @@
-this is now complete
+this is not complete
 
+
+Solve & Lock -> Placement List -> Merge & Audit -> Render Template
 
 ## STEP 1: ALGEBRA (CLOCK <-> A|B|C|D -> t)
 - **Current Time Rule:** If the input is `now` or `time now`, use the user's current local 24-hour time (`HH:MM`).
