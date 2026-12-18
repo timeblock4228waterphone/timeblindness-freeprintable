@@ -106,6 +106,21 @@ Show the current 24-hour hour as a 6-slot clock grid.
 ```
 
 
+Show the current 24-hour hour as a 6-slot clock grid (Low Mode — Every 2 Hours).
+
+1. Take the current 24-hour hour H (from 00 to 23; if 00, use 24).
+2. Solve H = 6(a - 1) + b (where a is 1–4 and b is 1–6).
+3. Apply Low Mode 2-hour rounding to b:
+   - If b is 6 or 1 -> use 6
+   - If b is 2 or 3 -> use 2
+   - If b is 4 or 5 -> use 4
+4. Choose the arrow for a: 1 = ↖, 2 = ↙, 3 = ↗, 4 = ↘.
+5. In the grid below (rendered inside a ```text block using parentheses), put the arrow inside the matching even slot ((2), (4), or (6)) and write the remaining slots as (1) through (6):
+
+(1)|(2)|(3)
+(4)|(5)|(6)
+
+
 
 
 ```
