@@ -53,95 +53,28 @@ time now | Low Energy
 
 
 
+this is the what it looks for the notecoard
+wihtout the thing
+
++---------+---------+   +---+---+---+
+|         |         |   |   |   |   |
++---------+---------+   +---+---+---+
+|         |         |   |   |   |   |
++---------+---------+   +---+---+---+
+---------------------+---------------------
+          |             +---+---+---+
+     -----+-----        |   |   |   |
+          |             +---+---+---+
+                        |   |   |   |
+                        +---+---+---+
+                        |   |   |   |
+                        +---+---+---+
 
 
 
 
-Solve & Lock -> Placement List -> Merge & Audit -> Render Template
 
-## STEP 1: ALGEBRA (CLOCK <-> A|B|C|D -> t)
-- **Current Time Rule:** If the input is `now` or `time now`, use the user's current local 24-hour time (`HH:MM`).
-- **From Clock (HH:MM):**
-  - Use 24-hour H (00–23). If H = 00, treat as 24. Solve H = 6(A - 1) + B (A = 1–4, B = 1–6).
-  - Compute M5 = M - (M mod 5). If M5 = 00, treat as 60. Solve M5 = 30(C - 1) + 5D (C = 1–2, D = 1–6).
-- **From Seed (A|B|C|D -> t):**
-  - H = 6(A - 1) + B (if 24, reset to 00).
-  - M5 = 30(C - 1) + 5D (if 60, reset to 00).
-  - t = 60(H) + M5 (leave t blank if any digit is _).
 
-## STEP 2: VISUAL RULES
-- **Top (6-Slot Grid / Hours A & B):** Replace active slot (matching B) with diagonal arrow for A (1 = ↖, 2 = ↙, 3 = ↗, 4 = ↘).
-- **Middle (4-Way / Quarter q):** Replace active quarter with cardinal arrow for raw minutes M (00–14 = ↑, 15–29 = →, 30–44 = ↓, 45–59 = ←).
-- **Bottom (12-Slot Grid / 5-Minute Block C & D):** Replace active slot (`(m1)`–`(m12)`) with `(x)`.
-  - C=1: D1=m1 (M05), D2=m2 (M10), D3=m3 (M15), D4=m4 (M20), D5=m5 (M25), D6=m6 (M30)
-  - C=2: D1=m7 (M35), D2=m8 (M40), D3=m9 (M45), D4=m10 (M50), D5=m11 (M55), D6=m12 (M00)
-
-## TEMPLATE (Render inside a ```text block; strip `01|`–`16|` prefixes; keep exact spaces & layout)
-01|Seed: A|B|C|D | t=(t) (H=(H), M5=(M5))
-02|
-03|TOP (6-Slot Grid)
-04|(1)|(2)|(3)
-05|(4)|(5)|(6)
-06|
-07|MIDDLE (4-Way)
-08|   (00)
-09|(45)|(15)
-10|   (30)
-11|
-12|BOTTOM (12-Slot Grid)
-13|(m1)|(m2)|(m3)
-14|(m4)|(m5)|(m6)
-15|(m7)|(m8)|(m9)
-16|(m10)|(m11)|(m12)
-
-## EXECUTION TRIGGER
-time now
-
-or
-
-## STEP 1: ENERGY MODE & TOKEN BUDGET (MAX 2 TOKENS)
-- **LOW (1 token — Top Only):** Track **Hours (`A|B`)** only. Hide Middle and Bottom grids.
-- **MEDIUM (2 tokens — Top + Middle):** Track **Hours (`A|B`) + 15-Min Quarter (`q`)**. Hide Bottom grid.
-- **HIGH (2 tokens — Top + Bottom):** Track **Hours (`A|B`) + 5-Min Block (`C|D`)**. Hide Middle grid.
-
-## STEP 2: ALGEBRA (CLOCK <-> A|B|C|D -> t)
-- **Current Time Rule:** If the input is `now` or `time now`, use the user's current local 24-hour time (`HH:MM`).
-- **From Clock (HH:MM):**
-  - Use 24-hour H (00–23). If H = 00, treat as 24. Solve H = 6(A - 1) + B (A = 1–4, B = 1–6).
-  - Compute M5 = M - (M mod 5). If M5 = 00, treat as 60. Solve M5 = 30(C - 1) + 5D (C = 1–2, D = 1–6).
-- **From Seed (A|B|C|D -> t):**
-  - H = 6(A - 1) + B (if 24, reset to 00).
-  - M5 = 30(C - 1) + 5D (if 60, reset to 00).
-  - t = 60(H) + M5 (leave t blank if any digit is _).
-
-## STEP 3: VISUAL RULES (RENDER ONLY ACTIVE SECTIONS FOR CHOSEN MODE)
-- **TOP (6-Slot Grid / Hours A & B) [Always Shown]:** Replace active slot (matching B) with diagonal arrow for A (1 = ↖, 2 = ↙, 3 = ↗, 4 = ↘).
-- **MIDDLE (4-Way / Quarter q) [MEDIUM Only]:** Replace active quarter with cardinal arrow for raw minutes M (00–14 = ↑, 15–29 = →, 30–44 = ↓, 45–59 = ←).
-- **BOTTOM (12-Slot Grid / 5-Minute Block C & D) [HIGH Only]:** Replace active slot (`(m1)`–`(m12)`) with `(x)`.
-  - C=1: D1=m1 (M05), D2=m2 (M10), D3=m3 (M15), D4=m4 (M20), D5=m5 (M25), D6=m6 (M30)
-  - C=2: D1=m7 (M35), D2=m8 (M40), D3=m9 (M45), D4=m10 (M50), D5=m11 (M55), D6=m12 (M00)
-
-## TEMPLATE (Render inside a ```text block; omit inactive sections)
-Mode: [LOW / MEDIUM / HIGH] | Seed: A|B|C|D | t=(t) (H=(H), M5=(M5))
-
-TOP (6-Slot Grid)
-(1)|(2)|(3)
-(4)|(5)|(6)
-
-MIDDLE (4-Way)
-   (00)
-(45)|(15)
-   (30)
-
-BOTTOM (12-Slot Grid)
-(m1)|(m2)|(m3)
-(m4)|(m5)|(m6)
-(m7)|(m8)|(m9)
-(m10)|(m11)|(m12)
-
-## EXECUTION TRIGGER
-- **MODE:** MEDIUM
-- **INPUT:** time now
 
 
 
@@ -162,19 +95,7 @@ Show the current 24-hour hour as a 6-slot clock grid.
 ```
 
 
-Show the current 24-hour hour as a 6-slot clock grid (Low Mode — Every 2 Hours).
 
-1. Take the current 24-hour hour H (from 00 to 23; if 00, use 24).
-2. Solve H = 6(a - 1) + b (where a is 1–4 and b is 1–6).
-3. Apply Low Mode 2-hour rounding to b:
-   - If b is 6 or 1 -> use 6
-   - If b is 2 or 3 -> use 2
-   - If b is 4 or 5 -> use 4
-4. Choose the arrow for a: 1 = ↖, 2 = ↙, 3 = ↗, 4 = ↘.
-5. In the grid below (rendered inside a ```text block using parentheses), put the arrow inside the matching even slot ((2), (4), or (6)) and write the remaining slots as (1) through (6):
-
-(1)|(2)|(3)
-(4)|(5)|(6)
 
 
 
