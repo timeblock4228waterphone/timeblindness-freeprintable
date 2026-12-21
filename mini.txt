@@ -109,6 +109,27 @@ time now
 
 
 
+1. Take the current 24-hour time (HH:MM).
+2. Choose the Minute Arrow for MM:
+   - 00–14 = ↑
+   - 15–29 = →
+   - 30–44 = ↓
+   - 45–59 = ←
+3. Find the current hour HH inside the 24-hour decoder grid below and replace ONLY that number with the Minute Arrow (keep all other numbers visible):
+
+[ 1 | 13 ]   [ 2 | 14 ]   [ 3 | 15 ]
+[ 7 | 19 ]   [ 8 | 20 ]   [ 9 | 21 ]
+------------------------------------
+[ 4 | 16 ]   [ 5 | 17 ]   [ 6 | 18 ]
+[10 | 22 ]   [11 | 23 ]   [12 | 00 ]
+
+time now
+
+
+
+
+
+
 ```
 
 Left Hand:  Pinky [19–24] | Ring [13–18] | Middle [ 7-12 ] | Index [1-6]
