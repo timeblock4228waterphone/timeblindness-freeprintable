@@ -67,6 +67,54 @@ Arrows: [A Arrow] [B Arrow] [Minute Arrow]
 Hybrid: (A, B) [Minute Arrow]
  time now
 
+Turn the current 24-hour time (`HH:MM`) into the 3-part Time Star dashboard below (treat `00` as `24`; do not add or subtract offsets):
+
+
+
+1. **4-Corner Key (`A`):** Find which 6-hour block the current hour `H` (`1–24`) belongs to (`1–6`, `7–12`, `13–18`, or `19–24`) and replace ONLY that block with `X`.
+2. **6-Room Map (`B`):** Find which room (`1–6`) contains the current hour `H` using the key below and replace ONLY that number with `X`:
+   * **b1** = 1, 7, 13, 19
+   * **b2** = 2, 8, 14, 20
+   * **b3** = 3, 9, 15, 21
+   * **b4** = 4, 10, 16, 22
+   * **b5** = 5, 11, 17, 23
+   * **b6** = 6, 12, 18, 24 *(24 = 00 / Midnight)*
+3. **15-Min Arrow (`C`):** Put the matching arrow for the current minutes `MM` inside `[   ]`:
+   * `00–14` = **↑** | `15–29` = **→** | `30–44` = **↓** | `45–59` = **←**
+
+Output ONLY this dashboard with zero extra text:
+
+```text
+    4-Corner Key (A)            6-Room Map (B)          15-Min (C)
+    [ 1–6  | 13–18 ]            [ 1 ] | [ 2 ] | [ 3 ]      [   ]
+    ----------------            ---------------------
+    [ 7–12 | 19–24 ]            [ 4 ] | [ 5 ] | [ 6 ]
+```
+time now
+
+
+Show me the current 24-hour time using my 3-part Time Star dashboard (treat 00 as 24, no timezone offsets):
+
+1. 4-Corner Key (A): Replace the current 6-hour block (1–6, 7–12, 13–18, or 19–24) with X.
+2. 6-Room Map (B): Replace the current room number (1–6) with X using this key:
+   - b1 = 1, 7, 13, 19
+   - b2 = 2, 8, 14, 20
+   - b3 = 3, 9, 15, 21
+   - b4 = 4, 10, 16, 22
+   - b5 = 5, 11, 17, 23
+   - b6 = 6, 12, 18, 24 (24 = 00)
+3. 15-Min Arrow (C): Put the arrow for the current minutes inside the box (00–14 = ↑, 15–29 = →, 30–44 = ↓, 45–59 = ←).
+
+Output ONLY this dashboard with zero extra text:
+```text
+    4-Corner Key (A)            6-Room Map (B)          15-Min (C)
+    [ 1–6  | 13–18 ]            [ 1 ] | [ 2 ] | [ 3 ]      [   ]
+    ----------------            ---------------------
+    [ 7–12 | 19–24 ]            [ 4 ] | [ 5 ] | [ 6 ]
+```
+time now
+
+
 
 
 
