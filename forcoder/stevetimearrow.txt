@@ -91,6 +91,7 @@ Then part 2
 Round M down to the nearest 5 (
 
 Solve M5 = 30(c - 1) + 5d (c = 1–2, d = 1–6).
+ - If `M5 = 00`, treat `M5` as `60` (note: `60` still pairs with `↑` since original `M` was `00–04`).
 Output
 
 [a]|[b] |[arrow]|[c]|[d]
