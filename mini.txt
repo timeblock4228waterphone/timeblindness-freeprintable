@@ -95,6 +95,9 @@ Show the current 24-hour hour as a 6-slot clock grid.
 ```
 
 
+[1]|[13]|[2]|[14]|[3]|[15]
+[4]|[16]|[5]|[17]|[6]|[
+
 
 
 
