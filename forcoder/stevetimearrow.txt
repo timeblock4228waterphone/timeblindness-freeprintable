@@ -40,35 +40,45 @@ INPUT TIME: (fly)
 part 3
 
 
-this acts like a star for time. how it works that you put into lets say you have somthing you want to start.
+# Time Star Dashboard
 
+Convert the `INPUT TIME` at the bottom into my 3-part Time Star dashboard (24-hour format, treat `00` as `24`, no timezone offsets):
 
-you open a document. then you copy the algra below and copy it. 
+## Rules
+1. **4-Corner Key (A):** Replace the active 6-hour block (`1–6`, `7–12`, `13–18`, or `19–24`) with `X`.
+2. **6-Room Map (B):** Replace the active room number (`1–6`) with `X` using this key:
+   - `b1` = 1, 7, 13, 19
+   - `b2` = 2, 8, 14, 20
+   - `b3` = 3, 9, 15, 21
+   - `b4` = 4, 10, 16, 22
+   - `b5` = 5, 11, 17, 23
+   - `b6` = 6, 12, 18, 24 (`24` = `00`)
+3. **15-Min (C):** Replace `00–59` with the arrow for the active 15-minute quadrant (`00–14` = `↑`, `15–29` = `→`, `30–44` = `↓`, `45–59` = `←`).
 
-there is two verison one where there is just arrow. and the other one with number and arrow. you just copy . that copy would show that you started it. kinda like a star that you get for starting that doesnt care that you do . just that you started.
+## Output Format
+Keep **A (2x2)**, **B (2x3)**, and **C (1x1)** as three separate Markdown tables:
 
-1. 6-Hr Block:  1–6 = ↖  |  7–12 = ↙  |  13–18 = ↗  |  19–24 = ↘
-2. Hour Slot:   1 = ↖  |  2 = ↑  |  3 = ↗  |  4 = ↙  |  5 = ↓  |  6 = ↘
-3. 15-Min Qtr:  :00 = ↑  |  :15 = →  |  :30 = ↓  |  :45 = ←
+### 1. 4-Corner Key (A)
+| | |
+| :---: | :---: |
+| 1–6 | 13–18 |
+| 7–12 | 19–24 |
 
+### 2. 6-Room Map (B)
+| | | |
+| :---: | :---: | :---: |
+| 1 | 2 | 3 |
+| 4 | 5 | 6 |
 
-Convert the INPUT TIME at the bottom into my 3-part Time Star dashboard (24-hour format, treat 00 as 24, no timezone offsets):
+### 3. 15-Min (C)
+| |
+| :---: |
+| 00–59 |
 
-1. 4-Corner Key (A): Show a 2x2 Markdown table with 1–6, 13–18 on row 1 and 7–12, 19–24 on row 2. Replace the active 6-hour block with X.
-2. 6-Room Map (B): Show a 2x3 Markdown table with 1, 2, 3 on row 1 and 4, 5, 6 on row 2. Replace the active room number with X using:
-   - Room 1 = 1, 7, 13, 19
-   - Room 2 = 2, 8, 14, 20
-   - Room 3 = 3, 9, 15, 21
-   - Room 4 = 4, 10, 16, 22
-   - Room 5 = 5, 11, 17, 23
-   - Room 6 = 6, 12, 18, 24 (24 = 00)
-3. 15-Min (C): Write "15-Min (C):" followed by the arrow for the current minutes (00–14 = ↑, 15–29 = →, 30–44 = ↓, 45–59 = ←).
+---
 
-Rules:
-- Start with one short sentence confirming the time, then show the three parts cleanly.
-- Never use square brackets or code blocks in your answer.
-
-INPUT TIME: 
+**INPUT TIME:** 
+time now
 
 
 
