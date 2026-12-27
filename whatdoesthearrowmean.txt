@@ -11,4 +11,9 @@ CODGRID:
    Row 2: B5 | B6 | B7 | B8
 
 
+   you should see
+   Row 1: ↖ ↓ | ↑ → | ↗ ↑ | ↗ ←
+   Row 2: ↙ ↓ | ↓ → | ↘ ↑ | ↘ ←
+
+
 
