@@ -1,5 +1,9 @@
 
-what does imput "fly" means it means ask user for time now or what time you need?
+under construction
+
+
+
+part 1
 
 ## ARROW TIME (24h: 00:00–23:59)
 - **Validation:** Invalid time or out-of-range → reply ONLY: `AMBIGUOUS`
@@ -22,7 +26,7 @@ TEMPLATE what it looks like below the block below inside one ```` ```text ```` b
 [H_BOT] | [M_BOT]
 ```
 
-INPUT TIME:(fly)
+INPUT TIME now
 
 
 / part2 
@@ -34,7 +38,7 @@ Round M down to the nearest 5 (M5: 00, 05, 10... 55). If M5 = 00, treat as 60.
 Solve M5 = 30(c - 1) + 5d (c = 1–2, d = 1–6).
 layout in this exact format:
 a|b|c|d
-INPUT TIME: (fly)
+INPUT TIME: now
 
 
 part 3.1
@@ -48,48 +52,10 @@ Output ONLY these two lines with zero extra text:
 Arrows: [A Arrow] [B Arrow] [Minute Arrow]
 Hybrid: (A, B) [Minute Arrow]
 
-part 3.2
 
 
-# Time Star Dashboard
 
-Convert the `INPUT TIME` at the bottom into my 3-part Time Star dashboard (24-hour format, treat `00` as `24`, no timezone offsets):
 
-## Rules
-1. **4-Corner Key (A):** Replace the active 6-hour block (`1–6`, `7–12`, `13–18`, or `19–24`) with `X`.
-2. **6-Room Map (B):** Replace the active room number (`1–6`) with `X` using this key:
-   - `b1` = 1, 7, 13, 19
-   - `b2` = 2, 8, 14, 20
-   - `b3` = 3, 9, 15, 21
-   - `b4` = 4, 10, 16, 22
-   - `b5` = 5, 11, 17, 23
-   - `b6` = 6, 12, 18, 24 (`24` = `00`)
-3. **15-Min (C):** Replace `00–59` with the arrow for the active 15-minute quadrant (`00–14` = `↑`, `15–29` = `→`, `30–44` = `↓`, `45–59` = `←`).
-
-## Output Format
-Keep **A (2x2)**, **B (2x3)**, and **C (1x1)** as three separate Markdown tables:
-
-### 1. 4-Corner Key (A)
-| | |
-| :---: | :---: |
-| 1–6 | 13–18 |
-| 7–12 | 19–24 |
-
-### 2. 6-Room Map (B)
-| | | |
-| :---: | :---: | :---: |
-| 1 | 2 | 3 |
-| 4 | 5 | 6 |
-
-### 3. 15-Min (C)
-| |
-| :---: |
-| 00–59 |
-
----
-
-**INPUT TIME:** 
-time now
 
 
 
