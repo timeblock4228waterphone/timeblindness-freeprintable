@@ -31,6 +31,13 @@ INPUT TIME now
 
 / part2 
 
+Take the 24-hour hour H (if it's 00, use 24). Solve H = 6(a - 1) + b(where a is 1–4 and b is 1–6). 
+Round the minutes down to the nearest 5 (M5). If it's 00, use 60. Solve M5 = 30(c - 1) + 5d (where c is 1–2 and d is 1–6).
+
+layout in this exact format:
+a|b|c|d
+INPUT TIME: now
+
 Use 24-hour H (00–23). If H = 00, treat as 24.
 Solve H = 6(a - 1) + b (a = 1–4, b = 1–6).
 
