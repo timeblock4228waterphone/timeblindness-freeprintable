@@ -1,4 +1,23 @@
+under construction
+
+
 FREE TO COPY & MAIL (CC0 1.0 Public Domain — No rights reserved)
+
+
+1. Take the current 24-hour hour H (from 00 to 23).
+2. Find H inside the 24-hour decoder grid below and replace ONLY that number with an X (keep all other numbers visible):
+
+[ 1 | 13 ]   [ 2 | 14 ]   [ 3 | 15 ]
+[ 7 | 19 ]   [ 8 | 20 ]   [ 9 | 21 ]
+------------------------------------
+[ 4 | 16 ]   [ 5 | 17 ]   [ 6 | 18 ]
+[10 | 22 ]   [11 | 23 ]   [12 | 00 ]
+
+time now
+
+
+
+
 
 Feel free to copy-paste this text into a letter or print it on plain white paper to mail to anyone in a screen-free, zero-supply environment (no watch, phone, scissors, or tape needed).
 
